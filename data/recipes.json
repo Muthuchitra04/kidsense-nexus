@@ -1,0 +1,460 @@
+{
+  "breakfast": [
+    {
+      "name": "Banana Pancakes",
+      "time": "15 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["2 bananas", "2 eggs", "1/2 cup flour", "honey"],
+      "instructions": "1. Mash bananas\n2. Mix with eggs and flour\n3. Cook on pan for 2-3 minutes each side\n4. Drizzle with honey",
+      "benefits": "Energy boost, potassium, protein",
+      "emoji": "🥞"
+    },
+    {
+      "name": "Egg Omelette with Vegetables",
+      "time": "10 minutes",
+      "age": "5+",
+      "type": "non-vegetarian",
+      "ingredients": ["3 eggs", "onion", "tomato", "capsicum", "cheese", "salt", "pepper"],
+      "instructions": "1. Beat eggs with salt and pepper\n2. Add chopped vegetables\n3. Pour in hot pan with oil\n4. Add cheese and fold\n5. Serve hot",
+      "benefits": "High protein breakfast, vitamins from veggies, filling",
+      "emoji": "🍳"
+    },
+    {
+      "name": "Chicken Sandwich",
+      "time": "15 minutes",
+      "age": "6+",
+      "type": "non-vegetarian",
+      "ingredients": ["whole wheat bread", "grilled chicken", "lettuce", "tomato", "mayo", "cheese"],
+      "instructions": "1. Toast bread lightly\n2. Spread mayo on bread\n3. Layer chicken, lettuce, tomato, cheese\n4. Cover and cut diagonally",
+      "benefits": "Protein-packed breakfast, portable, tasty",
+      "emoji": "🥪"
+    },
+    {
+      "name": "Egg Bhurji (Scrambled Eggs)",
+      "time": "12 minutes",
+      "age": "6+",
+      "type": "non-vegetarian",
+      "ingredients": ["4 eggs", "onion", "tomato", "green chili", "coriander", "spices"],
+      "instructions": "1. Sauté onions and tomatoes\n2. Add spices and green chili\n3. Add beaten eggs\n4. Scramble until cooked\n5. Garnish with coriander",
+      "benefits": "Indian style protein breakfast, spicy and tasty",
+      "emoji": "🍳"
+    },
+    {
+      "name": "Idli with Sambar",
+      "time": "20 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["idli batter", "sambar powder", "vegetables", "dal", "tamarind"],
+      "instructions": "1. Steam idli batter for 10-12 minutes\n2. Boil dal and vegetables\n3. Add sambar powder and tamarind\n4. Serve hot idli with sambar",
+      "benefits": "Easy to digest, protein-rich, traditional Tamil breakfast",
+      "emoji": "🥘"
+    },
+    {
+      "name": "Pongal",
+      "time": "25 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["1 cup rice", "1/4 cup moong dal", "ghee", "pepper", "cumin", "ginger", "curry leaves"],
+      "instructions": "1. Pressure cook rice and dal together\n2. Heat ghee in pan\n3. Add cumin, pepper, ginger, curry leaves\n4. Mix with cooked rice-dal\n5. Serve hot",
+      "benefits": "Comfort food, good digestion, warming for body",
+      "emoji": "🍚"
+    },
+    {
+      "name": "Dosai with Chutney",
+      "time": "15 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["dosa batter", "coconut", "green chili", "ginger", "dal"],
+      "instructions": "1. Heat dosa tawa\n2. Spread batter thin and cook crispy\n3. Grind coconut, chili, ginger for chutney\n4. Serve hot with chutney",
+      "benefits": "Light breakfast, protein from dal, coconut is healthy fat",
+      "emoji": "🥞"
+    },
+    {
+      "name": "Oatmeal with Fruits",
+      "time": "10 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["1 cup oats", "2 cups milk", "berries", "honey", "nuts"],
+      "instructions": "1. Cook oats with milk for 5 minutes\n2. Top with berries and nuts\n3. Add honey to taste",
+      "benefits": "Fiber, sustained energy, brain food",
+      "emoji": "🥣"
+    },
+    {
+      "name": "Upma",
+      "time": "15 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["1 cup rava (semolina)", "vegetables", "mustard seeds", "curry leaves", "ghee"],
+      "instructions": "1. Roast rava until light golden\n2. Temper mustard, curry leaves in ghee\n3. Add vegetables and cook\n4. Add water and roasted rava\n5. Cook for 5 minutes",
+      "benefits": "Quick breakfast, filling, easy to digest",
+      "emoji": "🍛"
+    },
+    {
+      "name": "Poha (Flattened Rice)",
+      "time": "15 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["poha (flattened rice)", "peanuts", "curry leaves", "turmeric", "lemon", "vegetables"],
+      "instructions": "1. Rinse poha and drain\n2. Temper mustard, curry leaves\n3. Add vegetables and cook\n4. Add poha, turmeric, salt\n5. Garnish with peanuts and lemon",
+      "benefits": "Light, easy to digest, popular breakfast across India",
+      "emoji": "🍚"
+    }
+  ],
+  "lunch": [
+    {
+      "name": "Veggie Pasta",
+      "time": "20 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["pasta", "broccoli", "carrots", "cheese", "olive oil"],
+      "instructions": "1. Boil pasta\n2. Steam vegetables\n3. Mix together with olive oil and cheese\n4. Serve hot",
+      "benefits": "Carbs for energy, vitamins from veggies",
+      "emoji": "🍝"
+    },
+    {
+      "name": "Grilled Chicken Salad",
+      "time": "20 minutes",
+      "age": "7+",
+      "type": "non-vegetarian",
+      "ingredients": ["chicken breast", "lettuce", "cucumber", "tomato", "olive oil", "lemon"],
+      "instructions": "1. Grill chicken with spices\n2. Chop vegetables\n3. Mix all in bowl\n4. Dress with olive oil and lemon",
+      "benefits": "Low carb, high protein, fresh and healthy",
+      "emoji": "🥗"
+    },
+    {
+      "name": "Fish Curry with Rice",
+      "time": "30 minutes",
+      "age": "7+",
+      "type": "non-vegetarian",
+      "ingredients": ["fish pieces", "coconut", "tamarind", "curry leaves", "spices", "rice"],
+      "instructions": "1. Cook rice\n2. Make coconut-tamarind gravy\n3. Add fish pieces and cook\n4. Temper with curry leaves\n5. Serve with rice",
+      "benefits": "Omega-3 rich, brain food, traditional coastal recipe",
+      "emoji": "🐟"
+    },
+    {
+      "name": "Egg Curry with Chapati",
+      "time": "25 minutes",
+      "age": "6+",
+      "type": "non-vegetarian",
+      "ingredients": ["boiled eggs", "onion", "tomato", "spices", "chapati"],
+      "instructions": "1. Boil and peel eggs\n2. Make onion-tomato gravy\n3. Add eggs and simmer\n4. Serve with chapati",
+      "benefits": "Affordable protein, filling, comfort food",
+      "emoji": "🥚"
+    },
+    {
+      "name": "Curd Rice (Thayir Sadam)",
+      "time": "10 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["cooked rice", "curd (yogurt)", "mustard seeds", "curry leaves", "green chili", "salt"],
+      "instructions": "1. Mash cooked rice well\n2. Mix with fresh curd\n3. Temper mustard, curry leaves, green chili\n4. Pour over curd rice\n5. Serve cool",
+      "benefits": "Cooling for body, good for digestion, probiotic-rich",
+      "emoji": "🍚"
+    },
+    {
+      "name": "Sambar Rice",
+      "time": "30 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["rice", "toor dal", "vegetables", "sambar powder", "tamarind", "tomato"],
+      "instructions": "1. Cook rice separately\n2. Pressure cook dal with vegetables\n3. Add sambar powder, tamarind, tomato\n4. Mix with rice or serve separately",
+      "benefits": "Complete meal, protein + carbs, traditional comfort food",
+      "emoji": "🍛"
+    },
+    {
+      "name": "Lemon Rice",
+      "time": "15 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["cooked rice", "lemon juice", "peanuts", "curry leaves", "turmeric", "mustard seeds"],
+      "instructions": "1. Heat oil, add mustard seeds, curry leaves\n2. Add turmeric, peanuts\n3. Mix with cooked rice\n4. Add lemon juice and mix well",
+      "benefits": "Tangy taste kids love, Vitamin C, easy to pack for school",
+      "emoji": "🍋"
+    },
+    {
+      "name": "Chicken Rice Bowl",
+      "time": "25 minutes",
+      "age": "7+",
+      "type": "non-vegetarian",
+      "ingredients": ["chicken breast", "brown rice", "vegetables", "soy sauce"],
+      "instructions": "1. Cook rice\n2. Grill chicken and cut into pieces\n3. Stir-fry vegetables\n4. Mix all together",
+      "benefits": "Protein, complex carbs, balanced meal",
+      "emoji": "🍚"
+    },
+    {
+      "name": "Rasam Rice",
+      "time": "20 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["rice", "tomato", "tamarind", "rasam powder", "garlic", "curry leaves"],
+      "instructions": "1. Cook rice\n2. Boil tomatoes with tamarind water\n3. Add rasam powder and garlic\n4. Temper with curry leaves\n5. Pour over rice",
+      "benefits": "Good for cold, aids digestion, immunity booster",
+      "emoji": "🍲"
+    },
+    {
+      "name": "Quinoa Vegetable Bowl",
+      "time": "20 minutes",
+      "age": "7+",
+      "type": "vegetarian",
+      "ingredients": ["quinoa", "mixed vegetables", "olive oil", "lemon", "herbs"],
+      "instructions": "1. Cook quinoa\n2. Roast vegetables\n3. Mix together\n4. Dress with olive oil and lemon",
+      "benefits": "Superfood, complete protein, gluten-free",
+      "emoji": "🥗"
+    }
+  ],
+  "dinner": [
+    {
+      "name": "Baked Fish with Veggies",
+      "time": "30 minutes",
+      "age": "7+",
+      "type": "non-vegetarian",
+      "ingredients": ["fish fillet", "lemon", "vegetables", "olive oil", "herbs"],
+      "instructions": "1. Season fish with lemon and herbs\n2. Arrange vegetables around fish\n3. Drizzle with olive oil\n4. Bake at 400°F for 20 minutes",
+      "benefits": "Omega-3, protein, vitamins",
+      "emoji": "🐟"
+    },
+    {
+      "name": "Grilled Chicken with Salad",
+      "time": "25 minutes",
+      "age": "7+",
+      "type": "non-vegetarian",
+      "ingredients": ["chicken breast", "mixed greens", "cherry tomatoes", "cucumber", "olive oil"],
+      "instructions": "1. Marinate chicken with spices\n2. Grill until cooked\n3. Prepare fresh salad\n4. Slice chicken over salad",
+      "benefits": "Light dinner, high protein, low carb",
+      "emoji": "🍗"
+    },
+    {
+      "name": "Mutton Soup",
+      "time": "45 minutes",
+      "age": "8+",
+      "type": "non-vegetarian",
+      "ingredients": ["mutton pieces", "onion", "garlic", "ginger", "pepper", "coriander"],
+      "instructions": "1. Pressure cook mutton with spices\n2. Strain and make clear soup\n3. Add pepper and coriander\n4. Serve hot",
+      "benefits": "Iron-rich, warming, traditional healing soup",
+      "emoji": "🍲"
+    },
+    {
+      "name": "Prawn Fry",
+      "time": "20 minutes",
+      "age": "8+",
+      "type": "non-vegetarian",
+      "ingredients": ["prawns", "onion", "curry leaves", "chili powder", "turmeric", "lemon"],
+      "instructions": "1. Clean and marinate prawns\n2. Sauté onions and curry leaves\n3. Add prawns and cook\n4. Squeeze lemon before serving",
+      "benefits": "Low calorie, high protein, coastal favorite",
+      "emoji": "🦐"
+    },
+    {
+      "name": "Chapati with Dal",
+      "time": "25 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["wheat flour", "toor dal", "tomato", "onion", "spices", "ghee"],
+      "instructions": "1. Knead wheat flour dough\n2. Pressure cook dal with tomato, onion\n3. Roll chapatis and cook on tawa\n4. Serve chapati with dal and ghee",
+      "benefits": "Whole wheat fiber, protein from dal, balanced dinner",
+      "emoji": "🫓"
+    },
+    {
+      "name": "Vegetable Biryani",
+      "time": "40 minutes",
+      "age": "7+",
+      "type": "vegetarian",
+      "ingredients": ["basmati rice", "mixed vegetables", "yogurt", "biryani masala", "mint", "fried onions"],
+      "instructions": "1. Marinate vegetables in yogurt and spices\n2. Cook rice 70% done\n3. Layer vegetables and rice\n4. Cook on low heat for 15 minutes\n5. Garnish with fried onions and mint",
+      "benefits": "Aromatic, nutritious, special occasion meal kids love",
+      "emoji": "🍚"
+    },
+    {
+      "name": "Kuzhambu with Rice",
+      "time": "30 minutes",
+      "age": "7+",
+      "type": "vegetarian",
+      "ingredients": ["vegetables", "tamarind", "kuzhambu powder", "rice", "coconut oil"],
+      "instructions": "1. Cook rice\n2. Cook vegetables in tamarind water\n3. Add kuzhambu powder\n4. Temper with mustard and curry leaves\n5. Serve with rice",
+      "benefits": "Traditional Tamil curry, tangy taste, vegetable nutrition",
+      "emoji": "🍛"
+    },
+    {
+      "name": "Chicken Curry with Rice",
+      "time": "35 minutes",
+      "age": "8+",
+      "type": "non-vegetarian",
+      "ingredients": ["chicken", "onion", "tomato", "curry leaves", "coconut", "spices", "rice"],
+      "instructions": "1. Cook rice\n2. Sauté onions, add chicken and spices\n3. Add tomato, coconut paste\n4. Cook until chicken is tender\n5. Garnish with curry leaves",
+      "benefits": "Protein-rich, traditional Tamil flavor, complete meal",
+      "emoji": "🍗"
+    },
+    {
+      "name": "Palak Paneer",
+      "time": "25 minutes",
+      "age": "7+",
+      "type": "vegetarian",
+      "ingredients": ["spinach", "paneer cubes", "onion", "tomato", "cream", "spices"],
+      "instructions": "1. Blanch and blend spinach\n2. Make onion-tomato base\n3. Add spinach puree\n4. Add paneer cubes\n5. Finish with cream",
+      "benefits": "Iron from spinach, protein from paneer, kids favorite",
+      "emoji": "🥬"
+    },
+    {
+      "name": "Mixed Vegetable Curry",
+      "time": "25 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["mixed vegetables", "coconut", "spices", "curry leaves", "rice"],
+      "instructions": "1. Pressure cook vegetables\n2. Make coconut paste\n3. Mix vegetables with coconut gravy\n4. Temper with curry leaves\n5. Serve with rice",
+      "benefits": "Variety of vegetables, coconut nutrition, balanced meal",
+      "emoji": "🥘"
+    }
+  ],
+  "snacks": [
+    {
+      "name": "Chicken Nuggets (Homemade)",
+      "time": "25 minutes",
+      "age": "6+",
+      "type": "non-vegetarian",
+      "ingredients": ["chicken mince", "bread crumbs", "egg", "spices", "oil"],
+      "instructions": "1. Mix chicken mince with spices\n2. Shape into nuggets\n3. Dip in egg, coat with bread crumbs\n4. Shallow fry or bake\n5. Serve with ketchup",
+      "benefits": "Healthier than store-bought, protein snack, kids love it",
+      "emoji": "🍗"
+    },
+    {
+      "name": "Egg Puffs",
+      "time": "30 minutes",
+      "age": "7+",
+      "type": "non-vegetarian",
+      "ingredients": ["puff pastry", "boiled eggs", "onion", "spices", "curry leaves"],
+      "instructions": "1. Boil and chop eggs\n2. Make masala with onions and spices\n3. Mix eggs with masala\n4. Wrap in puff pastry\n5. Bake until golden",
+      "benefits": "Tea-time favorite, portable snack, tasty",
+      "emoji": "🥐"
+    },
+    {
+      "name": "Chicken Rolls",
+      "time": "20 minutes",
+      "age": "7+",
+      "type": "non-vegetarian",
+      "ingredients": ["chapati", "shredded chicken", "vegetables", "mayo", "cheese"],
+      "instructions": "1. Cook and shred chicken\n2. Mix with vegetables and mayo\n3. Spread on chapati\n4. Add cheese and roll\n5. Toast lightly",
+      "benefits": "Complete snack, portable, tasty and filling",
+      "emoji": "🌯"
+    },
+    {
+      "name": "Fish Fingers",
+      "time": "25 minutes",
+      "age": "7+",
+      "type": "non-vegetarian",
+      "ingredients": ["fish fillet", "bread crumbs", "egg", "lemon", "spices"],
+      "instructions": "1. Cut fish into finger shapes\n2. Marinate with lemon and spices\n3. Coat with egg and bread crumbs\n4. Fry until golden\n5. Serve with tartar sauce",
+      "benefits": "Omega-3, protein, fun finger food",
+      "emoji": "🐟"
+    },
+    {
+      "name": "Apple Slices with Peanut Butter",
+      "time": "5 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["1 apple", "2 tbsp peanut butter"],
+      "instructions": "1. Slice apple into wedges\n2. Serve with peanut butter for dipping",
+      "benefits": "Fiber, protein, satisfying",
+      "emoji": "🍎"
+    },
+    {
+      "name": "Murukku",
+      "time": "30 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["rice flour", "urad dal flour", "butter", "sesame seeds", "cumin", "salt"],
+      "instructions": "1. Mix flours with butter and spices\n2. Make dough with water\n3. Use murukku press to make spirals\n4. Deep fry until golden\n5. Store in airtight container",
+      "benefits": "Traditional Tamil snack, crunchy, festival favorite",
+      "emoji": "🥨"
+    },
+    {
+      "name": "Sundal (Chickpea Snack)",
+      "time": "15 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["chickpeas (soaked)", "coconut", "mustard seeds", "curry leaves", "green chili"],
+      "instructions": "1. Boil chickpeas until soft\n2. Temper mustard, curry leaves, green chili\n3. Add boiled chickpeas\n4. Add grated coconut\n5. Serve warm or cool",
+      "benefits": "High protein, fiber, filling snack, festival special",
+      "emoji": "🥜"
+    },
+    {
+      "name": "Banana Bajji (Fritters)",
+      "time": "20 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["ripe bananas", "besan (gram flour)", "rice flour", "chili powder", "salt", "oil for frying"],
+      "instructions": "1. Slice bananas lengthwise\n2. Make batter with flours and spices\n3. Dip banana slices in batter\n4. Deep fry until golden\n5. Serve hot with chutney",
+      "benefits": "Sweet and savory, energy boost, rainy day favorite",
+      "emoji": "🍌"
+    },
+    {
+      "name": "Thattai (Rice Crackers)",
+      "time": "25 minutes",
+      "age": "6+",
+      "type": "vegetarian",
+      "ingredients": ["rice flour", "urad dal flour", "peanuts", "sesame", "butter", "chili powder"],
+      "instructions": "1. Mix all flours with butter\n2. Add peanuts, sesame, spices\n3. Make small flat discs\n4. Deep fry until crispy\n5. Store in container",
+      "benefits": "Crunchy snack, traditional, good for munching",
+      "emoji": "🍘"
+    },
+    {
+      "name": "Yogurt Parfait",
+      "time": "5 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["yogurt", "granola", "berries", "honey"],
+      "instructions": "1. Layer yogurt in a glass\n2. Add granola and berries\n3. Drizzle with honey\n4. Repeat layers",
+      "benefits": "Probiotics, antioxidants, calcium",
+      "emoji": "🥛"
+    },
+    {
+      "name": "Sweet Paniyaram",
+      "time": "20 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["dosa batter", "jaggery", "banana", "cardamom", "ghee"],
+      "instructions": "1. Mix dosa batter with jaggery\n2. Add mashed banana and cardamom\n3. Pour in paniyaram pan\n4. Cook with ghee until golden\n5. Serve warm",
+      "benefits": "Healthy sweet snack, jaggery is iron-rich, kids love it",
+      "emoji": "⚫"
+    },
+    {
+      "name": "Coconut Ladoo",
+      "time": "15 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["grated coconut", "jaggery", "cardamom powder", "ghee"],
+      "instructions": "1. Heat jaggery with little water\n2. Add grated coconut\n3. Add cardamom powder\n4. Cook until thick\n5. Make small balls when cool",
+      "benefits": "Natural sweet, coconut is healthy, festival treat",
+      "emoji": "🥥"
+    },
+    {
+      "name": "Veggie Sticks with Hummus",
+      "time": "5 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["carrots", "celery", "cucumber", "hummus"],
+      "instructions": "1. Cut veggies into sticks\n2. Serve with hummus for dipping",
+      "benefits": "Vitamins, fiber, protein",
+      "emoji": "🥕"
+    },
+    {
+      "name": "Roasted Makhana (Fox Nuts)",
+      "time": "10 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["makhana (fox nuts)", "ghee", "salt", "pepper", "chat masala"],
+      "instructions": "1. Heat ghee in pan\n2. Add makhana and roast\n3. Add salt, pepper, chat masala\n4. Roast until crunchy\n5. Store in container",
+      "benefits": "Low calorie, high protein, crunchy and addictive",
+      "emoji": "🌰"
+    },
+    {
+      "name": "Fruit Chaat",
+      "time": "10 minutes",
+      "age": "5+",
+      "type": "vegetarian",
+      "ingredients": ["mixed fruits", "lemon juice", "chat masala", "black salt", "mint"],
+      "instructions": "1. Chop all fruits\n2. Mix in a bowl\n3. Add lemon juice and spices\n4. Toss well\n5. Garnish with mint",
+      "benefits": "Vitamin-rich, refreshing, tangy and sweet",
+      "emoji": "🍇"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "Math": {
+    "tips": [
+      "Break problems into smaller steps - solve one part at a time!",
+      "Draw pictures or diagrams to visualize the problem",
+      "Practice with easier problems first, then increase difficulty",
+      "Use real-life examples (like sharing cookies or counting money)",
+      "Check your work by solving backwards",
+      "Make flashcards for formulas and practice daily",
+      "Explain the problem out loud to yourself or a toy"
+    ],
+    "motivation": "Every math expert started as a beginner. You've got this! 🌟",
+    "study_duration": "20-30 minutes with 5-minute breaks"
+  },
+  "Science": {
+    "tips": [
+      "Watch educational videos to see concepts in action",
+      "Create colorful mind maps for different topics",
+      "Do simple experiments at home (with parent supervision)",
+      "Relate science to everyday life (cooking is chemistry!)",
+      "Use mnemonics to remember difficult terms",
+      "Ask 'why' and 'how' questions about everything",
+      "Draw diagrams and label them repeatedly"
+    ],
+    "motivation": "Science is all around you! Be curious and explore! 🔬",
+    "study_duration": "25 minutes focused study, then hands-on activity"
+  },
+  "English": {
+    "tips": [
+      "Read for 15 minutes daily - start with books you enjoy",
+      "Keep a vocabulary notebook with new words",
+      "Practice writing short stories or diary entries",
+      "Read out loud to improve pronunciation and fluency",
+      "Watch movies with subtitles to improve reading",
+      "Play word games like Scrabble or crossword puzzles",
+      "Summarize what you read in your own words"
+    ],
+    "motivation": "Every great writer started with one word. Keep writing! ✍️",
+    "study_duration": "15-20 minutes reading + 10 minutes writing"
+  },
+  "History": {
+    "tips": [
+      "Create a timeline to see events in order",
+      "Make up stories connecting historical events",
+      "Watch documentaries or historical videos",
+      "Use flashcards for dates and important people",
+      "Relate history to present-day events",
+      "Create character cards for important figures",
+      "Quiz yourself with friends or family"
+    ],
+    "motivation": "History is full of amazing stories - you're learning real adventures! 📚",
+    "study_duration": "20 minutes study + 10 minutes discussion"
+  },
+  "General": {
+    "tips": [
+      "Study at the same time every day to build a routine",
+      "Remove distractions - put phone away during study time",
+      "Take breaks every 20-30 minutes to stay fresh",
+      "Teach what you learned to someone else",
+      "Stay hydrated and have healthy snacks nearby",
+      "Get 8-10 hours of sleep for better memory",
+      "Reward yourself after completing study goals",
+      "Use a timer to stay focused (Pomodoro technique)"
+    ],
+    "motivation": "You're building your future one study session at a time! 💪",
+    "study_duration": "25 minutes focused work + 5 minutes break"
+  },
+  "Memory": {
+    "tips": [
+      "Create acronyms or silly sentences to remember lists",
+      "Use the 'chunking' method - group info into smaller parts",
+      "Repeat information out loud 3 times",
+      "Study before sleeping - your brain consolidates memory at night",
+      "Use colors and drawings to make information memorable",
+      "Practice retrieving info from memory, not just re-reading",
+      "Connect new info to things you already know"
+    ],
+    "motivation": "Your brain is like a muscle - the more you use it, the stronger it gets! 🧠",
+    "study_duration": "15 minutes study + 5 minutes recall practice"
+  },
+  "Focus": {
+    "tips": [
+      "Study in a quiet, well-lit space",
+      "Use noise-canceling headphones or calm background music",
+      "Put phone on 'Do Not Disturb' mode",
+      "Set specific goals before each study session",
+      "Use a fidget toy if it helps you concentrate",
+      "Do 5 minutes of exercise before studying to energize",
+      "Break big tasks into tiny 5-minute chunks"
+    ],
+    "motivation": "Focus is a superpower you can train! Start small and build up! ⚡",
+    "study_duration": "15-minute focused bursts with 3-minute breaks"
+  },
+  "Confidence": {
+    "tips": [
+      "Start with problems you CAN solve to build momentum",
+      "Keep a 'success journal' - write down what you learned each day",
+      "Remember: mistakes are proof you're trying and learning",
+      "Compare yourself to your past self, not others",
+      "Celebrate small wins - every step counts!",
+      "Use positive self-talk: 'I can do hard things'",
+      "Ask for help - it's a sign of strength, not weakness"
+    ],
+    "motivation": "Believe in yourself! You're capable of amazing things! 🌈",
+    "study_duration": "Start with just 10 minutes - build confidence gradually"
+  }
+}

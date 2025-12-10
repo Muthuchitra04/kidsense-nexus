@@ -1,0 +1,42 @@
+{
+  "healthy": {
+    "items": [
+      "apple", "banana", "orange", "grapes", "strawberry", "watermelon", "mango", "pineapple",
+      "carrot", "broccoli", "spinach", "tomato", "cucumber", "lettuce", "celery", "kale",
+      "chicken", "fish", "salmon", "egg", "tofu", "beans", "lentils",
+      "rice", "oats", "quinoa", "whole wheat", "brown rice",
+      "milk", "yogurt", "cheese", "nuts", "almonds", "walnuts",
+      "salad", "soup", "smoothie", "juice", "water"
+    ],
+    "rating": "Excellent",
+    "emoji": "🌟",
+    "color": "#4CAF50",
+    "advice": "Great choice! Keep eating healthy foods like this.",
+    "benefits": "Provides essential nutrients, vitamins, and energy for learning and growth."
+  },
+  "moderate": {
+    "items": [
+      "bread", "pasta", "cereal", "pancake", "sandwich", "burger", "pizza",
+      "french fries", "potato", "corn", "peanut butter",
+      "ice cream", "cake", "cookie", "muffin", "donut"
+    ],
+    "rating": "Okay in Moderation",
+    "emoji": "⚠️",
+    "color": "#FF9800",
+    "advice": "It's okay sometimes, but try to balance with healthier options.",
+    "benefits": "Can provide energy but should be balanced with fruits and vegetables."
+  },
+  "unhealthy": {
+    "items": [
+      "chips", "chocolate", "candy", "soda", "cola", "soft drink",
+      "energy drink", "fried chicken", "hot dog", "nachos",
+      "cookies", "sweets", "gummy", "lollipop", "sugar",
+      "junk food", "fast food", "instant noodles", "ramen"
+    ],
+    "rating": "Not Healthy",
+    "emoji": "❌",
+    "color": "#F44336",
+    "advice": "Try to limit this. Choose healthier snacks like fruits or nuts instead.",
+    "benefits": "High in sugar/salt/fat. Too much can affect concentration and energy levels."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "happy": {
+    "templates": [
+      "{name} found a magical {object} in the garden that made everyone smile!",
+      "One sunny day, {name} and {character} went on an adventure to the {place} and had so much fun!",
+      "{name} learned to {activity} and felt so proud and happy!"
+    ]
+  },
+  "motivational": {
+    "templates": [
+      "{name} tried and tried, and finally succeeded at {activity}. Never give up!",
+      "Even though it was hard, {name} kept practicing and became great at {activity}!",
+      "{name} believed in themselves and achieved something amazing!"
+    ]
+  },
+  "sleepy": {
+    "templates": [
+      "{name} snuggled with {character} under the stars and drifted into sweet dreams...",
+      "After a fun day, {name} closed their eyes and dreamed of magical {place}...",
+      "Goodnight, {name}. Tomorrow brings new adventures with {character}..."
+    ]
+  },
+  "adventure": {
+    "templates": [
+      "{name} and {character} discovered a secret {place} full of treasures!",
+      "One day, {name} went on a quest to find the magical {object}!",
+      "{name} sailed across the ocean with {character} to explore new lands!"
+    ]
+  },
+  "funny": {
+    "templates": [
+      "{name} and {character} played a silly game with a {object} and couldn't stop laughing!",
+      "The funniest thing happened when {name} tried to teach {character} to {activity}!",
+      "{name} told the silliest joke and everyone giggled all day long!"
+    ]
+  }
+}
